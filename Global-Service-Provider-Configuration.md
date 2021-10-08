@@ -75,7 +75,7 @@ SCIMMY.Config.set({
 });
 ```
 
-### Configuring Authentication Schemes
+### Authentication Schemes
 
 Service provider authentication schemes can be set in the same way as other configuration properties, and are cumulative.  
 The authenticationSchemes collection can be reset by providing an empty array as the value for the authenticationSchemes property.  
