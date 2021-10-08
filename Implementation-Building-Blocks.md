@@ -3,7 +3,7 @@ These can be used to construct custom resource types and handle errors encounter
 
 ## Type Classes
 
-*   `SCIMMY.Types.Attribute`  
+*   ##### `SCIMMY.Types.Attribute`  
     Defines a SCIM schema attribute, and is used to ensure a given resource's value conforms to the attribute definition.
     
 *   `SCIMMY.Types.SchemaDefinition`  
