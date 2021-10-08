@@ -13,7 +13,7 @@ The stored configuration can be retrieved by calling `SCIMMY.Config.get()`, whic
 The structure of the object reflects the example provided in [RFC7643§8.5](https://datatracker.ietf.org/doc/html/rfc7643#section-8.5):
 ```json
 {
-    "documentationUri": null,
+    "documentationUri": "/path/to/documentation.html",
     "patch": {
         "supported": false
     },
